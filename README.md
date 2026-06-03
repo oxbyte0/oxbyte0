@@ -16,7 +16,6 @@ HackTheBox machines · Sherlocks · Active Directory · Web exploitation
 
 ### recent writeups
 
-<!-- posts will show here if you add a GitHub Actions workflow to auto-update -->
 → [oxbyte.blog](https://oxbyte.blog)
 
 ---
